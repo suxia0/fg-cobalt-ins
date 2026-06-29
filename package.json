@@ -1,0 +1,37 @@
+{
+  "name": "instagram-parser-api",
+  "version": "1.0.0",
+  "description": "Lightweight API to parse Instagram post/reel metadata without downloading files",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "instagram",
+    "parser",
+    "api",
+    "metadata",
+    "social-media"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1",
+    "express-rate-limit": "^8.3.2",
+    "dotenv": "^17.2.3",
+    "cors": "^2.8.5",
+    "set-cookie-parser": "^2.7.2",
+    "undici": "^6.24.1",
+    "zod": "^4.2.1"
+  },
+  "optionalDependencies": {
+    "redis": "^4.7.1",
+    "rate-limit-redis": "^4.3.1"
+  }
+}
